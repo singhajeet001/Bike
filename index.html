@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Vehicle Showroom</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" href="#">E-Showroom</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#vehicles">Vehicles</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero d-flex align-items-center text-center text-light">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Future of Mobility</h1>
+      <p class="lead">Explore eco-friendly electric bikes & cars with advanced technology</p>
+      <a href="#vehicles" class="btn btn-success btn-lg mt-3">Explore Now</a>
+    </div>
+  </section>
+
+  <!-- Vehicles Section -->
+  <section id="vehicles" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">Our Vehicles</h2>
+      <div class="row g-4">
+        <!-- Vehicle Card 1 -->
+        <div class="col-md-4">
+          <div class="card shadow hover-card">
+            <img src="images/bike2.jpg" class="card-img-top" alt="EV Bike">
+            <div class="card-body text-center">
+              <h5 class="card-title">E-Bike X1</h5>
+              <p class="card-text">Range: 120km | Charging: 2 hrs</p>
+              <button class="btn btn-success" onclick="showDetails('E-Bike X1')">View Details</button>
+            </div>
+          </div>
+        </div>
+        <!-- Vehicle Card 2 -->
+        <div class="col-md-4">
+          <div class="card shadow hover-card">
+            <img src="images/bike.jpg" class="card-img-top" alt="EV Car">
+            <div class="card-body text-center">
+              <h5 class="card-title">E-Car Z3</h5>
+              <p class="card-text">Range: 300km | Charging: 3.5 hrs</p>
+              <button class="btn btn-success" onclick="showDetails('E-Car Z3')">View Details</button>
+            </div>
+          </div>
+        </div>
+        <!-- Vehicle Card 3 -->
+        <div class="col-md-4">
+          <div class="card shadow hover-card">
+            <img src="images/bike1.jpg" class="card-img-top" alt="EV Scooter">
+            <div class="card-body text-center">
+              <h5 class="card-title">E-Scooter V2</h5>
+              <p class="card-text">Range: 90km | Charging: 1.5 hrs</p>
+              <button class="btn btn-success" onclick="showDetails('E-Scooter V2')">View Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">About Us</h2>
+      <p class="lead">We are committed to bringing the latest in electric vehicle innovation to make your journey eco-friendly and cost-effective. Our mission is to accelerate the adoption of sustainable transport solutions.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4">Contact Us</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form class="shadow p-4 rounded bg-white">
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" placeholder="Type your message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-success w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3">
+    <p class="mb-0">© 2025 E-Vehicle Showroom. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
